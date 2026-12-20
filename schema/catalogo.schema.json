@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "catalogo.schema.json",
+  "title": "Item do catálogo Pra assistir",
+  "type": "object",
+  "required": [
+    "id",
+    "titulo",
+    "tipo",
+    "ano",
+    "generos",
+    "sinopse",
+    "status",
+    "progresso",
+    "nota"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Slug estável derivado do título"
+    },
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tipo": {
+      "enum": [
+        "filme",
+        "serie",
+        "anime",
+        "outro"
+      ]
+    },
+    "ano": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "generos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sinopse": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "quero_assistir",
+        "assistindo",
+        "ja_assisti",
+        "abandonado"
+      ]
+    },
+    "progresso": {
+      "type": "object",
+      "required": [
+        "temporada",
+        "episodio"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "temporada": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "episodio": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "nota": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 5
+    }
+  }
+}
