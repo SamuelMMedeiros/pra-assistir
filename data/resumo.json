@@ -1,0 +1,12 @@
+{
+  "total": 1962,
+  "por_tipo": {
+    "filme": 1060,
+    "serie": 432,
+    "anime": 362,
+    "outro": 108
+  },
+  "a_identificar": 468,
+  "exportado_em": "2026-12-20T18:07:44-03:00",
+  "versao_esquema": "1.0.0"
+}

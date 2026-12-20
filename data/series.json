@@ -1,0 +1,6050 @@
+[
+  {
+    "id": "11-22-63",
+    "titulo": "11.22.63",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "18-again",
+    "titulo": "18 Again",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "1923",
+    "titulo": "1923",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "22-11-63",
+    "titulo": "22.11.63",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "30-moedas",
+    "titulo": "30 Moedas",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "50-states-of-fright",
+    "titulo": "50 States of Fright",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "56-dias",
+    "titulo": "56 Dias",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "9-1-1",
+    "titulo": "9-1-1",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "9-1-1-lone-star",
+    "titulo": "9-1-1: Lone Star",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "9-1-1-nashville",
+    "titulo": "9-1-1: Nashville",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-caminho-do-ceu",
+    "titulo": "A Caminho do Céu",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-danca-da-morte-the-stand",
+    "titulo": "A Dança da Morte (The Stand)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-gente-tenta",
+    "titulo": "A Gente Tenta",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-grande-ilusao",
+    "titulo": "A GRANDE ILUSÃO",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-guerra-entre-o-mar-e-a-terra-the-war-between-the-land-and-the-sea",
+    "titulo": "A Guerra entre o Mar e a Terra (The War Between the Land and the Sea)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-hora-do-diabo-the-devil-s-hour",
+    "titulo": "A Hora do Diabo (The Devil's Hour)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-hospede",
+    "titulo": "A Hóspede",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-idade-dourada-the-gilded-age",
+    "titulo": "A Idade Dourada (The Gilded Age)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-lei-e-o-crime",
+    "titulo": "A Lei é o Crime",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-maldicao-da-mansao-bly",
+    "titulo": "A Maldição da Mansão Bly",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-maldicao-da-residencia-hill",
+    "titulo": "A Maldição da Residência Hill",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-namorada-ideal-the-girlfriend",
+    "titulo": "A Namorada Ideal (The Girlfriend)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-pior-das-bruxas",
+    "titulo": "A Pior das Bruxas",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-time-called-you",
+    "titulo": "A Time Called You",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-vida-e-a-historia-de-madam-c-j-walker",
+    "titulo": "A Vida e a História de Madam C.J. Walker",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-vida-pela-frente",
+    "titulo": "A Vida Pela Frente",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "a-vinganca-do-casamento-perfeito",
+    "titulo": "A Vingança do Casamento Perfeito",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "adolepeixes",
+    "titulo": "Adolepeixes",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "advogada-extraordinaria",
+    "titulo": "Advogada Extraordinária",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "after-life",
+    "titulo": "After Life",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "agents-of-s-h-i-e-l-d",
+    "titulo": "Agents of S.H.I.E.L.D.",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ai-girl",
+    "titulo": "AI Girl",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "alien-earth",
+    "titulo": "Alien: Earth",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "all-her-fault",
+    "titulo": "All Her Fault",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "alem-da-imaginacao-the-twilight-zone",
+    "titulo": "Além da Imaginação (The Twilight Zone)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "american-horror-stories",
+    "titulo": "American Horror Stories",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "american-horror-story",
+    "titulo": "American Horror Story",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "amor-como-a-galaxia",
+    "titulo": "Amor como a galáxia",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "amor-da-minha-vida",
+    "titulo": "Amor da Minha Vida",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "amor-e-batatas-the-potato-lab",
+    "titulo": "Amor e Batatas (The Potato Lab)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "anne-with-an-e",
+    "titulo": "Anne with an E",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "aprendendo-a-licao",
+    "titulo": "Aprendendo a Lição",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "arcane",
+    "titulo": "Arcane",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "are-you-safe",
+    "titulo": "Are You Safe?",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "as-bruxas-mayfair",
+    "titulo": "As Bruxas Mayfair",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "assustadoramente-apaixonados-spooky-in-love",
+    "titulo": "Assustadoramente Apaixonados (Spooky in Love)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "atlanta",
+    "titulo": "Atlanta",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "atypical",
+    "titulo": "Atypical",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "avatar-os-sete-refugios",
+    "titulo": "Avatar: Os Sete Refúgios",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "avatar-the-legend-of-korra",
+    "titulo": "Avatar: The Legend of Korra",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "b99",
+    "titulo": "B99",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "bela-recatada-e-do-lar-american-housewife",
+    "titulo": "Bela, Recatada e do Lar (American Housewife)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ben-10",
+    "titulo": "Ben 10",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "berlin",
+    "titulo": "Berlin",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "better-call-saul",
+    "titulo": "Better Call Saul",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "big-shot-treinador-de-elite",
+    "titulo": "Big Shot - Treinador de Elite",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "black-bird",
+    "titulo": "Black Bird",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "black-doves",
+    "titulo": "Black Doves",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "black-knight",
+    "titulo": "Black Knight",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "black-mirror",
+    "titulo": "Black Mirror",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "bloom",
+    "titulo": "Bloom",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "blue-bloods",
+    "titulo": "Blue Bloods",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "bom-dia-veronica",
+    "titulo": "Bom Dia, Verônica",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "breaking-bad",
+    "titulo": "Breaking Bad",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "caleidoscopio-kaleidoscope",
+    "titulo": "Caleidoscópio (Kaleidoscope)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "califado",
+    "titulo": "Califado",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "calls",
+    "titulo": "Calls",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "castle-rock",
+    "titulo": "Castle Rock",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "castlevania",
+    "titulo": "Castlevania",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "castlevania-noturno",
+    "titulo": "Castlevania: Noturno",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "cavaleiro-da-lua",
+    "titulo": "Cavaleiro da Lua",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "cacadoras-de-recompensas",
+    "titulo": "Caçadoras de Recompensas",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "channel-zero",
+    "titulo": "Channel Zero",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "chapelwaite",
+    "titulo": "Chapelwaite",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "chaves",
+    "titulo": "Chaves",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "chicago-fire",
+    "titulo": "Chicago Fire",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "cidade-dos-homens",
+    "titulo": "Cidade dos Homens",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "cinco-dias-no-hospital-memorial",
+    "titulo": "Cinco Dias no Hospital Memorial",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "clark",
+    "titulo": "Clark",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "classe-dos-herois-fracos-weak-hero-class-1",
+    "titulo": "Classe dos Heróis Fracos (Weak Hero Class 1)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "club-de-cuervos",
+    "titulo": "Club de Cuervos",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "colin-em-preto-e-branco",
+    "titulo": "Colin em Preto e Branco",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "como-se-tornar-um-tirano",
+    "titulo": "Como Se Tornar um Tirano",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "connect",
+    "titulo": "Connect",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "coracoes-enterrados-buried-hearts",
+    "titulo": "Corações Enterrados (Buried Hearts)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "corpo-em-ch4mas",
+    "titulo": "CORPO EM CH4MAS",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "crashing",
+    "titulo": "Crashing",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "criminal-minds",
+    "titulo": "Criminal Minds",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "crush",
+    "titulo": "Crush",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "curb-your-enthusiasm",
+    "titulo": "Curb Your Enthusiasm",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "caes-de-caca",
+    "titulo": "Cães de caça",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dahmer",
+    "titulo": "Dahmer",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dahmer-um-canibal-americano",
+    "titulo": "Dahmer: Um Canibal Americano",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dark",
+    "titulo": "Dark",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dash-lily",
+    "titulo": "Dash & Lily",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dear-x",
+    "titulo": "Dear X",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "deaths-game-parte-2",
+    "titulo": "Death’s Game - Parte 2",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "debris",
+    "titulo": "Debris",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dele-dela",
+    "titulo": "Dele & Dela",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "depois-da-cabana",
+    "titulo": "Depois da Cabana",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "descendentes-do-sol",
+    "titulo": "Descendentes do Sol",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "desejo-proibido",
+    "titulo": "Desejo Proibido",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "desejo-sombrio",
+    "titulo": "Desejo Sombrio",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "desgraca-ao-seu-dispor",
+    "titulo": "Desgraça ao Seu Dispor",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "desmascarado-unmasked",
+    "titulo": "Desmascarado (Unmasked)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "desobediente",
+    "titulo": "Desobediente",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "devil-in-disguise-john-wayne-gacy",
+    "titulo": "Devil in Disguise: John Wayne Gacy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "devs",
+    "titulo": "Devs",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dexter-s-laboratory",
+    "titulo": "Dexter's Laboratory",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dirk-gently",
+    "titulo": "Dirk Gently",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "disclaimer",
+    "titulo": "Disclaimer",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "diario-de-horrores",
+    "titulo": "Diário de Horrores",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "diario-de-um-robo-assassino",
+    "titulo": "Diário de um Robô Assassino",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "diarios-de-um-robo-assassino",
+    "titulo": "Diários de um Robô Assassino",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "doctor-stranger",
+    "titulo": "Doctor Stranger",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "doctor-who",
+    "titulo": "Doctor Who",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "doubt",
+    "titulo": "Doubt",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dr-house",
+    "titulo": "Dr. House",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "dragon-raja",
+    "titulo": "Dragon Raja",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "duty-after-school",
+    "titulo": "Duty After School",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ego",
+    "titulo": "EGO",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "em-defesa-de-jacob",
+    "titulo": "Em Defesa de Jacob",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "em-nome-do-ceu-under-the-banner-of-heaven",
+    "titulo": "Em Nome do Céu (Under the Banner of Heaven)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "emily-em-paris",
+    "titulo": "Emily em Paris",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "entre-estranhos",
+    "titulo": "Entre Estranhos",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "entrevista-com-o-vampiro",
+    "titulo": "Entrevista com o Vampiro",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "er",
+    "titulo": "ER",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "escola-dos-espiritos-school-spirits",
+    "titulo": "Escola dos Espíritos (School Spirits)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "estacao-19-station-19",
+    "titulo": "Estação 19 (Station 19)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "eu-vou-te-encontrar",
+    "titulo": "Eu Vou Te Encontrar",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "eu-a-patroa-e-as-criancas",
+    "titulo": "Eu, a Patroa e as Crianças",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "evil",
+    "titulo": "Evil",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "evil-contatos-sobrenaturais-evil",
+    "titulo": "Evil Contatos Sobrenaturais (Evil)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "exclusive-fairytale",
+    "titulo": "Exclusive Fairytale",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "explicando",
+    "titulo": "Explicando",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "extraordinary",
+    "titulo": "Extraordinary",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "extraordinaria",
+    "titulo": "Extraordinária",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fallen-luz-e-sombra",
+    "titulo": "Fallen - Luz e Sombra",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fallen-luz-sombra",
+    "titulo": "Fallen: Luz & Sombra",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "familia-soprano",
+    "titulo": "Família Soprano",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "feria-segredos-obscuros",
+    "titulo": "Feria: Segredos Obscuros",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "flashman",
+    "titulo": "Flashman",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fleabag",
+    "titulo": "Fleabag",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "flor-sangrenta-bloody-flower",
+    "titulo": "Flor Sangrenta (Bloody Flower)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fogo-ardente",
+    "titulo": "Fogo Ardente",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "forever-uma-vida-eterna",
+    "titulo": "Forever: Uma Vida Eterna",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "foundation",
+    "titulo": "Foundation",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "friendly-rivalry",
+    "titulo": "Friendly Rivalry",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "friends",
+    "titulo": "Friends",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fringe-fronteiras",
+    "titulo": "Fringe (Fronteiras)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "from",
+    "titulo": "FROM",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fronteiras-do-universo-his-dark-materials",
+    "titulo": "Fronteiras do Universo (His Dark Materials)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "fundacao",
+    "titulo": "Fundação",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "game-of-thrones",
+    "titulo": "Game of Thrones",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "garota-sequestrada",
+    "titulo": "Garota Sequestrada",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "garotos-detetives-mortos-dead-boy-detectives",
+    "titulo": "Garotos Detetives Mortos (Dead Boy Detectives)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "gatunas",
+    "titulo": "Gatunas",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "genius-einstein",
+    "titulo": "Genius – Einstein",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ghost-whisperer",
+    "titulo": "Ghost Whisperer",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ghosted",
+    "titulo": "Ghosted",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "goblin",
+    "titulo": "Goblin",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "godfather-of-harlem",
+    "titulo": "Godfather of Harlem",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "good-girls",
+    "titulo": "Good Girls",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "grand-army",
+    "titulo": "Grand Army",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "greenhouse-academy",
+    "titulo": "Greenhouse Academy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "grey-s-anatomy",
+    "titulo": "Grey's Anatomy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "guerras-do-brasil-doc",
+    "titulo": "Guerras do Brasil.doc",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "habeas-corpus",
+    "titulo": "Habeas Corpus",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "hacks",
+    "titulo": "Hacks",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "half-bad",
+    "titulo": "Half Bad",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "happy-tree-friends",
+    "titulo": "Happy Tree Friends",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "he-man",
+    "titulo": "He-Man",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "hello-tomorrow",
+    "titulo": "Hello Tomorrow!",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "hemlock-grove",
+    "titulo": "Hemlock Grove",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "heroes",
+    "titulo": "Heroes",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "hi-hi-puffy-amiyumi",
+    "titulo": "Hi Hi Puffy AmiYumi",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "his-dark-materials",
+    "titulo": "His Dark Materials",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "historias-maravilhosas-amazing-stories",
+    "titulo": "Histórias Maravilhosas (Amazing Stories)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "hitori-no-shita",
+    "titulo": "Hitori no Shita",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "homecoming",
+    "titulo": "Homecoming",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "homem-x-bebe-man-vs-baby",
+    "titulo": "Homem x Bebê (Man vs Baby)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "house",
+    "titulo": "House",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "how-i-met-your-mother",
+    "titulo": "How I Met Your Mother",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "interligados-connect",
+    "titulo": "interligados (Connect)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "interview-with-the-vampire",
+    "titulo": "Interview with the Vampire",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "invencivel-invincible",
+    "titulo": "Invencível (Invincible)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "invincible",
+    "titulo": "Invincible",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "irmaos-de-guerra",
+    "titulo": "Irmãos de Guerra",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "irmaos-milagrosos-miraculous-brothers",
+    "titulo": "Irmãos Milagrosos (Miraculous Brothers)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "island",
+    "titulo": "Island",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "it-bem-vindos-a-derry",
+    "titulo": "it: bem-vindos a derry",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "it-welcome-to-derry",
+    "titulo": "IT: Welcome to Derry",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "jimer-play",
+    "titulo": "Jimer Play",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "jupiter-s-legacy",
+    "titulo": "Jupiter's Legacy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "just-beyond",
+    "titulo": "Just Beyond",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "justica",
+    "titulo": "Justiça",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "kamen-rider-dragon-knight",
+    "titulo": "Kamen Rider Dragon Knight",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "les-revenants",
+    "titulo": "Les Revenants",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "life-in-pieces",
+    "titulo": "Life in Pieces",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lioness",
+    "titulo": "Lioness",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "little-fires-everywhere",
+    "titulo": "Little Fires Everywhere",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "loki",
+    "titulo": "Loki",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "looney-tunes",
+    "titulo": "Looney Tunes",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lord-of-mysteries",
+    "titulo": "Lord of Mysteries",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lost",
+    "titulo": "Lost",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "love-a-historia-de-lisey",
+    "titulo": "Love - A História de Lisey",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "love-death-robots",
+    "titulo": "Love, Death & Robots",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lovecraft-country",
+    "titulo": "Lovecraft Country",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lovely-runner",
+    "titulo": "Lovely Runner",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lucifer",
+    "titulo": "Lucifer",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "lupin",
+    "titulo": "Lupin",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "maid",
+    "titulo": "Maid",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "mal-de-familia",
+    "titulo": "Mal de Família",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "manual-de-assassinato-para-boas-garotas-a-good-girl-s-guide-to-murder",
+    "titulo": "Manual de Assassinato para Boas Garotas (A Good Girl's Guide to Murder)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "mare-of-easttown",
+    "titulo": "Mare of Easttown",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "marianne",
+    "titulo": "Marianne",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "marry-my-husband",
+    "titulo": "Marry My Husband",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "materia-escura",
+    "titulo": "Matéria Escura",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "may-i-help-you",
+    "titulo": "May I Help You?",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "me-encontre-depois-da-escola",
+    "titulo": "Me Encontre Depois da Escola",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "melancia-cintilante-twinkling-watermelon",
+    "titulo": "Melancia Cintilante (Twinkling Watermelon)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "meus-clientes-fantasmas",
+    "titulo": "Meus Clientes Fantasmas",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "midnight-mass",
+    "titulo": "Midnight Mass",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "minha-menina",
+    "titulo": "Minha Menina",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "missa-da-meia-noite",
+    "titulo": "Missa da Meia-Noite",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "modern-family",
+    "titulo": "Modern Family",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "modern-love",
+    "titulo": "Modern Love",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "monsterland",
+    "titulo": "Monsterland",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "monstrous",
+    "titulo": "Monstrous",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "more-than-blue",
+    "titulo": "MORE THAN BLUE",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "motherland-fort-salem",
+    "titulo": "Motherland: Fort Salem",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "moving",
+    "titulo": "Moving",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "mr-mercedes",
+    "titulo": "Mr. Mercedes",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "muhammad-ali-o-maior",
+    "titulo": "Muhammad Ali: O Maior",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "my-calorie-boy",
+    "titulo": "My Calorie Boy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "never-ending-summer-verao-sem-fim",
+    "titulo": "Never Ending Summer (Verão Sem Fim)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "newtopia",
+    "titulo": "Newtopia",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ninguem-mandou",
+    "titulo": "Ninguém Mandou",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "nip-tuck",
+    "titulo": "Nip/Tuck",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "no-ordinary-family",
+    "titulo": "No Ordinary Family",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "normal-people",
+    "titulo": "Normal People",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "nosso-universo-our-universe",
+    "titulo": "Nosso Universo (Our Universe)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "nos-somos-a-onda",
+    "titulo": "Nós Somos a Onda",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-agente-divino",
+    "titulo": "O Agente Divino",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-agente-noturno",
+    "titulo": "O Agente Noturno",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-amor-dura-love-endures",
+    "titulo": "O amor dura (Love Endures)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-amor-mora-ao-lado",
+    "titulo": "O Amor Mora ao Lado",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-amor-nao-esta-esgotado",
+    "titulo": "O Amor Não Está Esgotado",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-domo-under-the-dome",
+    "titulo": "O Domo (Under the Dome)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-eternauta",
+    "titulo": "O Eternauta",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-filho-bastardo-do-diabo-the-bastard-son-the-devil-himself",
+    "titulo": "O Filho Bastardo do Diabo (The Bastard Son & The Devil Himself)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-gerente-da-noite-the-night-manager",
+    "titulo": "O Gerente da Noite (The Night Manager)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-grifo",
+    "titulo": "O Grifo",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-homem-das-castanhas",
+    "titulo": "O Homem das Castanhas",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-instituto",
+    "titulo": "O Instituto",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-jogo-da-morte",
+    "titulo": "O Jogo da Morte",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-plano-de-ressurreicao",
+    "titulo": "O Plano de Ressurreição",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-problema-dos-3-corpos",
+    "titulo": "O PROBLEMA DOS 3 CORPOS",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-segredo-de-widow-s-bay",
+    "titulo": "O Segredo de Widow's Bay",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-segredo-de-widows-bay",
+    "titulo": "O Segredo de Widows Bay",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-sinal",
+    "titulo": "O Sinal",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-tatuador-de-auschwitz",
+    "titulo": "O Tatuador de Auschwitz",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-urso",
+    "titulo": "O Urso",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-verao-que-mudou-minha-vida",
+    "titulo": "O Verão Que Mudou Minha Vida",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "o-ultimo-homem-da-terra-the-last-man-on-earth",
+    "titulo": "O Último Homem da Terra (The Last Man on Earth)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "off-campus-amores-improvaveis",
+    "titulo": "Off Campus: Amores Improváveis",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "oh-my-ghostess",
+    "titulo": "Oh My Ghostess",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "olhar-indiscreto",
+    "titulo": "Olhar Indiscreto",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "olhos-dourados-the-golden-eyes",
+    "titulo": "Olhos Dourados (The Golden Eyes)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "on-my-block",
+    "titulo": "On My Block",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "once-upon-a-time",
+    "titulo": "Once Upon a Time",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "origem",
+    "titulo": "Origem",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "os-novatos",
+    "titulo": "Os Novatos",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "os-outros",
+    "titulo": "Os Outros",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "os-padrinhos-magicos",
+    "titulo": "Os Padrinhos Mágicos",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "os-testamentos-das-filhas-de-gilead",
+    "titulo": "Os Testamentos Das Filhas de Gilead",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "outlander",
+    "titulo": "Outlander",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ozark",
+    "titulo": "Ozark",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pacificador",
+    "titulo": "Pacificador",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pagan-peak",
+    "titulo": "Pagan Peak",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "paradise",
+    "titulo": "Paradise",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "parks-and-recreation",
+    "titulo": "Parks and Recreation",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "peaky-blinders",
+    "titulo": "Peaky Blinders",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pecados-inconfessaveis",
+    "titulo": "PECADOS INCONFESSÁVEIS",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pela-metade",
+    "titulo": "Pela Metade",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "peppa-pig",
+    "titulo": "Peppa Pig",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "percy-jackson",
+    "titulo": "Percy Jackson",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "perfil-falso",
+    "titulo": "Perfil Falso",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "perifericos-the-peripheral",
+    "titulo": "Periféricos (The Peripheral)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "please-be-my-family",
+    "titulo": "Please Be My Family",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pluribus",
+    "titulo": "Pluribus",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "por-que-as-mulheres-m-tam-why-women-kill",
+    "titulo": "Por que as Mulheres M*tam (Why Women Kill)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "por-tras-dos-seus-olhos-behind-her-eyes",
+    "titulo": "Por Trás dos Seus Olhos (Behind Her Eyes)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pose",
+    "titulo": "Pose",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "power-rangers-in-space",
+    "titulo": "Power Rangers in Space",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "preacher",
+    "titulo": "Preacher",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pretendente-surpresa",
+    "titulo": "Pretendente Surpresa",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "projeto-zeta",
+    "titulo": "Projeto Zeta",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pssica",
+    "titulo": "Pssica",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "pushing-daisies",
+    "titulo": "Pushing Daisies",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "queen-of-tears",
+    "titulo": "Queen of Tears",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "quem-e-erin-carter",
+    "titulo": "QUEM É ERIN CARTER?",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "quer-brincar-de-gracie-darling",
+    "titulo": "Quer Brincar de Gracie Darling?",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "questao-de-tempo-about-time",
+    "titulo": "Questão de Tempo (About Time)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "quicksand",
+    "titulo": "Quicksand",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "rainha-das-lagrimas-queen-of-tears",
+    "titulo": "Rainha das Lágrimas (Queen of Tears)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "raizes",
+    "titulo": "Raízes",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "reign",
+    "titulo": "Reign",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ren-stimpy",
+    "titulo": "Ren & Stimpy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "revenant",
+    "titulo": "Revenant",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "revenge-of-others",
+    "titulo": "Revenge of Others",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ripley",
+    "titulo": "Ripley",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "rizzoli-e-isles",
+    "titulo": "Rizzoli e Isles",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "roseanne",
+    "titulo": "Roseanne",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "ruptura-severance",
+    "titulo": "Ruptura (Severance)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "s-line",
+    "titulo": "S Line",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "saga-horizonte-negro",
+    "titulo": "Saga Horizonte Negro",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "samurai-jack",
+    "titulo": "Samurai Jack",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "save-me",
+    "titulo": "Save Me",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "school-spirits",
+    "titulo": "School Spirits",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "scissor-seven",
+    "titulo": "Scissor Seven",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "se-a-vida-te-der-tangerinas-when-life-gives-you-tangerines",
+    "titulo": "Se a Vida Te Der Tangerinas... (When Life Gives You Tangerines)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "se-desejos-matassem-if-wishes-could-kill",
+    "titulo": "Se Desejos Matassem... (If Wishes Could Kill)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "se-eu-nao-tivesse-te-conhecido",
+    "titulo": "SE EU NÃO TIVESSE TE CONHECIDO",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "see",
+    "titulo": "SEE",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "seguranca-em-jogo",
+    "titulo": "Segurança em Jogo",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "servant",
+    "titulo": "Servant",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "seven-seconds",
+    "titulo": "Seven Seconds",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sex-education",
+    "titulo": "Sex Education",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "shameless",
+    "titulo": "Shameless",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sharp-objects",
+    "titulo": "Sharp Objects",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "she-would-never-know",
+    "titulo": "She Would Never Know",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "shining-vale",
+    "titulo": "Shining Vale",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "silo",
+    "titulo": "Silo",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "silverhawks",
+    "titulo": "SILVERHAWKS",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "slasher",
+    "titulo": "Slasher",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "smallville",
+    "titulo": "Smallville",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sneaky-pete",
+    "titulo": "Sneaky Pete",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sombras-de-nova-york",
+    "titulo": "Sombras de Nova York",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "somewhere-between",
+    "titulo": "Somewhere Between",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sonnental",
+    "titulo": "Sonnental",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sterling-point",
+    "titulo": "Sterling Point",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "stranger-things",
+    "titulo": "Stranger Things",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "strong-girl-nam-soon",
+    "titulo": "Strong Girl Nam-soon",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "suits",
+    "titulo": "Suits",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "super-choque",
+    "titulo": "Super Choque",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "svaty",
+    "titulo": "Svaty",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sweet-home",
+    "titulo": "Sweet Home",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "sweetpea",
+    "titulo": "Sweetpea",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "swimming-with-sharks",
+    "titulo": "Swimming With Sharks",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "so-a-terra-permanece-earth-abides",
+    "titulo": "Só a Terra Permanece (Earth Abides)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "talamasca-a-ordem-secreta",
+    "titulo": "Talamasca: A Ordem Secreta",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "tale-of-the-nine-tailed",
+    "titulo": "Tale of the Nine Tailed",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "tales-from-the-loop",
+    "titulo": "Tales from the Loop",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "teacup",
+    "titulo": "Teacup",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "tempest",
+    "titulo": "Tempest",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-americans",
+    "titulo": "The Americans",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-big-bang-theory",
+    "titulo": "The Big Bang Theory",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-crowded-room",
+    "titulo": "The Crowded Room",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-crown",
+    "titulo": "The Crown",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-daily-life-of-the-immortal-king",
+    "titulo": "The Daily Life of the Immortal King",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-early-spring",
+    "titulo": "The Early Spring",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-end-of-the-f-ing-world",
+    "titulo": "The End of the F***ing World",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-exorcist",
+    "titulo": "The Exorcist",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-gifted",
+    "titulo": "The Gifted",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-glory",
+    "titulo": "The Glory",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-haunting-of-hill-house",
+    "titulo": "The Haunting of Hill House",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-hunting-party",
+    "titulo": "The Hunting Party",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-leftovers",
+    "titulo": "The Leftovers",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-legend-of-korra",
+    "titulo": "The Legend of Korra",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-life-and-times-of-juniper-lee",
+    "titulo": "The Life and Times of Juniper Lee",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-nevers",
+    "titulo": "THE NEVERS",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-newsroom",
+    "titulo": "The Newsroom",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-night-of",
+    "titulo": "The Night Of",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-oa",
+    "titulo": "THE OA",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-office",
+    "titulo": "The Office",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-outsider",
+    "titulo": "The Outsider",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-politician",
+    "titulo": "The Politician",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-rookie",
+    "titulo": "The Rookie",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-sinner",
+    "titulo": "The Sinner",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-strain",
+    "titulo": "The Strain",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-terror",
+    "titulo": "The Terror",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-umbrella-academy",
+    "titulo": "The Umbrella Academy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-walking-dead-daryl-dixon",
+    "titulo": "The Walking Dead: Daryl Dixon",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "the-white-lotus",
+    "titulo": "The White Lotus",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "them",
+    "titulo": "Them",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "this-is-us",
+    "titulo": "This Is Us",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "toda-luz-que-nao-podemos-ver-all-the-light-we-cannot-see",
+    "titulo": "Toda Luz que Não Podemos Ver (All the Light We Cannot See)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "tomorrow",
+    "titulo": "Tomorrow",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "totally-spies",
+    "titulo": "Totally Spies!",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "toy-boy",
+    "titulo": "Toy Boy",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "trabalhar-mais-tarde-beber-agora-work-later-drink-now",
+    "titulo": "Trabalhar Mais Tarde, Beber Agora (Work Later, Drink Now)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "traicao-e-redencao-hyper-knife",
+    "titulo": "Traição e Redenção (Hyper Knife)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "true-detective",
+    "titulo": "True Detective",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "tres-espias-demais",
+    "titulo": "Três Espiãs Demais",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "tudo-bem-nao-ser-normal",
+    "titulo": "Tudo Bem Não Ser Normal",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "twin-peaks",
+    "titulo": "Twin Peaks",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "um-amor-diferente-do-seu",
+    "titulo": "Um Amor Diferente do Seu",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "um-amor-no-paraiso",
+    "titulo": "Um Amor no Paraíso",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "um-grude-de-amor",
+    "titulo": "Um Grude de Amor",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "um-trem-para-o-apocalipse-pending-train",
+    "titulo": "Um Trem para o Apocalipse (Pending Train)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "uma-familia-perfeita",
+    "titulo": "Uma Família Perfeita",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "uma-questao-de-quimica-lessons-in-chemistry",
+    "titulo": "Uma Questão de Química (Lessons in Chemistry)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "unicorn-warriors-eternal",
+    "titulo": "Unicorn: Warriors Eternal",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "valeria",
+    "titulo": "Valéria",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "vapor-humano",
+    "titulo": "VAPOR HUMANO",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "verao-sem-fim-never-ending-summer",
+    "titulo": "Verão sem fim (Never Ending Summer)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "vida",
+    "titulo": "Vida",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "vinagre-de-maca-apple-cider-vinegar",
+    "titulo": "Vinagre de Maçã (Apple Cider Vinegar)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "vingadores-unidos-avengers-assemble",
+    "titulo": "Vingadores Unidos (Avengers Assemble)",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "voce",
+    "titulo": "Você",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "voce-estava-la",
+    "titulo": "Você Estava Lá",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "wandavision",
+    "titulo": "WandaVision",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "warrior-nun",
+    "titulo": "Warrior Nun",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "washington-black",
+    "titulo": "Washington Black",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "watchmen",
+    "titulo": "Watchmen",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "wayne",
+    "titulo": "Wayne",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "wayward-pines",
+    "titulo": "Wayward Pines",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "we-crashed",
+    "titulo": "We Crashed",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "wecrashed",
+    "titulo": "WeCrashed",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "wednesday",
+    "titulo": "Wednesday",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "welcome-to-derry",
+    "titulo": "Welcome to Derry",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "westworld",
+    "titulo": "Westworld",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "white-collar",
+    "titulo": "White Collar",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "widows-bay",
+    "titulo": "Widow’s Bay",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "wonder-pets",
+    "titulo": "Wonder Pets",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "x-men-97",
+    "titulo": "X-Men '97",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "yellowjackets",
+    "titulo": "Yellowjackets",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "yellowstone",
+    "titulo": "Yellowstone",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "you",
+    "titulo": "YOU",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "your-honor",
+    "titulo": "Your Honor",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  },
+  {
+    "id": "z-nation",
+    "titulo": "Z Nation",
+    "tipo": "serie",
+    "ano": null,
+    "generos": [],
+    "sinopse": null,
+    "status": "quero_assistir",
+    "progresso": {
+      "temporada": null,
+      "episodio": null
+    },
+    "nota": null
+  }
+]
